@@ -1,0 +1,10 @@
+,df_name,duplicated_count,duplicated_percent
+0,order_items,0,0.0
+1,products,0,0.0
+2,customers,0,0.0
+3,category_name,0,0.0
+4,geolocation,261831,26.18
+5,sellers,0,0.0
+6,orders,0,0.0
+7,order_payments,0,0.0
+8,order_reviews,0,0.0
